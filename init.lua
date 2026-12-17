@@ -122,6 +122,8 @@ vim.lsp.config('roslyn_ls', {
     '/tmp/roslyn_ls/logs',
     '--stdio',
   },
+  filetypes = { 'cs' },
+  root_markers = { '*.sln', '*.slnx', '*.csproj', '.git' },
   capabilities = capabilities,
   settings = {
     ['csharp|inlay_hints'] = {
